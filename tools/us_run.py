@@ -98,6 +98,9 @@ def run_state(st, fips, slug, work, repo, workers, push):
                         str(pdir / f"tl_2024_{fips}_place"), str(rdir), str(repo), "--workers", str(workers)],
                        check=True, stdout=log, stderr=subprocess.STDOUT,
                        env={**os.environ, "PYTHONIOENCODING": "utf-8"})
+    (repo / "roadtrip").mkdir(exist_ok=True)
+    subprocess.run([sys.executable, "-P", str(HERE / "roadtrip.py"), str(pbf), str(repo / "roadtrip" / f"{st.lower()}.json.gz"), st],
+                   check=True, env={**os.environ, "PYTHONIOENCODING": "utf-8"})
     summary = (work / f"{st}.log").read_text(encoding="utf-8", errors="replace").strip().splitlines()[-1]
     print(f"[{st}] {summary} ({time.time() - t0:.0f}s total)", flush=True)
     if push:

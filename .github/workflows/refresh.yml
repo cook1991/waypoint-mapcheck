@@ -70,7 +70,7 @@ jobs:
       - name: Pack ${{ matrix.st }}
         run: |
           st=$(echo '${{ matrix.st }}' | tr A-Z a-z)
-          tar -cf "$RUNNER_TEMP/state-$st.tar" "states/$st"
+          tar -cf "$RUNNER_TEMP/state-$st.tar" "states/$st" "roadtrip/$st.json.gz"
       - uses: actions/upload-artifact@v5
         with:
           name: state-${{ matrix.st }}
