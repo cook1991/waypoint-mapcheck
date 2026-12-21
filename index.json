@@ -1,0 +1,691 @@
+{
+ "version": 2,
+ "towns": [
+  {
+   "slug": "nevada-mo",
+   "name": "Nevada, MO",
+   "lat": 37.84141,
+   "lon": -94.34923,
+   "radius_km": 15,
+   "updated": "2026-12-20",
+   "count": 47,
+   "path": "towns/nevada-mo.json"
+  },
+  {
+   "slug": "stjoseph-mo",
+   "name": "St. Joseph, MO",
+   "lat": 39.76673,
+   "lon": -94.8194,
+   "radius_km": 15,
+   "updated": "2026-12-20",
+   "count": 237,
+   "path": "towns/stjoseph-mo.json"
+  }
+ ],
+ "attribution": "Map data © OpenStreetMap contributors (ODbL). Road names: US Census Bureau TIGER/Line 2024 (public domain).",
+ "states": [
+  {
+   "code": "AK",
+   "bbox": [
+    51.71,
+    -176.798,
+    71.464,
+    -131.389
+   ],
+   "towns": 147,
+   "count": 5307,
+   "updated": "2026-12-20",
+   "path": "states/ak/index.json"
+  },
+  {
+   "code": "AL",
+   "bbox": [
+    30.051,
+    -88.575,
+    35.188,
+    -84.831
+   ],
+   "towns": 458,
+   "count": 32825,
+   "updated": "2026-12-20",
+   "path": "states/al/index.json"
+  },
+  {
+   "code": "AR",
+   "bbox": [
+    32.822,
+    -94.73,
+    36.697,
+    -89.705
+   ],
+   "towns": 476,
+   "count": 15172,
+   "updated": "2026-12-20",
+   "path": "states/ar/index.json"
+  },
+  {
+   "code": "AZ",
+   "bbox": [
+    31.162,
+    -114.922,
+    37.17,
+    -108.888
+   ],
+   "towns": 91,
+   "count": 35013,
+   "updated": "2026-12-20",
+   "path": "states/az/index.json"
+  },
+  {
+   "code": "CA",
+   "bbox": [
+    32.369,
+    -124.461,
+    42.165,
+    -114.422
+   ],
+   "towns": 482,
+   "count": 101466,
+   "updated": "2026-12-21",
+   "path": "states/ca/index.json"
+  },
+  {
+   "code": "CO",
+   "bbox": [
+    36.815,
+    -109.207,
+    41.185,
+    -101.925
+   ],
+   "towns": 265,
+   "count": 28560,
+   "updated": "2026-12-20",
+   "path": "states/co/index.json"
+  },
+  {
+   "code": "CT",
+   "bbox": [
+    40.88,
+    -73.746,
+    42.034,
+    -71.684
+   ],
+   "towns": 29,
+   "count": 1631,
+   "updated": "2026-12-20",
+   "path": "states/ct/index.json"
+  },
+  {
+   "code": "DC",
+   "bbox": [
+    38.704,
+    -77.217,
+    39.104,
+    -76.817
+   ],
+   "towns": 1,
+   "count": 1069,
+   "updated": "2026-12-21",
+   "path": "states/dc/index.json"
+  },
+  {
+   "code": "DE",
+   "bbox": [
+    38.26,
+    -75.957,
+    40.008,
+    -74.853
+   ],
+   "towns": 53,
+   "count": 1581,
+   "updated": "2026-12-21",
+   "path": "states/de/index.json"
+  },
+  {
+   "code": "FL",
+   "bbox": [
+    24.365,
+    -87.465,
+    31.182,
+    -79.84
+   ],
+   "towns": 402,
+   "count": 58300,
+   "updated": "2026-12-21",
+   "path": "states/fl/index.json"
+  },
+  {
+   "code": "GA",
+   "bbox": [
+    30.486,
+    -85.71,
+    35.185,
+    -80.656
+   ],
+   "towns": 522,
+   "count": 38530,
+   "updated": "2026-12-20",
+   "path": "states/ga/index.json"
+  },
+  {
+   "code": "HI",
+   "bbox": [
+    18.841,
+    -159.914,
+    22.42,
+    -154.71
+   ],
+   "towns": 162,
+   "count": 4791,
+   "updated": "2026-12-21",
+   "path": "states/hi/index.json"
+  },
+  {
+   "code": "IA",
+   "bbox": [
+    40.21,
+    -96.806,
+    43.697,
+    -89.983
+   ],
+   "towns": 849,
+   "count": 12993,
+   "updated": "2026-12-20",
+   "path": "states/ia/index.json"
+  },
+  {
+   "code": "ID",
+   "bbox": [
+    41.809,
+    -117.237,
+    48.925,
+    -110.904
+   ],
+   "towns": 194,
+   "count": 10050,
+   "updated": "2026-12-20",
+   "path": "states/id/index.json"
+  },
+  {
+   "code": "IL",
+   "bbox": [
+    36.806,
+    -91.628,
+    42.702,
+    -87.33
+   ],
+   "towns": 1249,
+   "count": 40081,
+   "updated": "2026-12-20",
+   "path": "states/il/index.json"
+  },
+  {
+   "code": "IN",
+   "bbox": [
+    37.69,
+    -88.131,
+    41.943,
+    -84.619
+   ],
+   "towns": 545,
+   "count": 21928,
+   "updated": "2026-12-20",
+   "path": "states/in/index.json"
+  },
+  {
+   "code": "KS",
+   "bbox": [
+    36.802,
+    -102.209,
+    40.197,
+    -94.41
+   ],
+   "towns": 577,
+   "count": 15025,
+   "updated": "2026-12-20",
+   "path": "states/ks/index.json"
+  },
+  {
+   "code": "KY",
+   "bbox": [
+    36.305,
+    -89.384,
+    39.312,
+    -82.152
+   ],
+   "towns": 363,
+   "count": 12026,
+   "updated": "2026-12-20",
+   "path": "states/ky/index.json"
+  },
+  {
+   "code": "LA",
+   "bbox": [
+    29.013,
+    -94.197,
+    33.207,
+    -89.55
+   ],
+   "towns": 298,
+   "count": 11309,
+   "updated": "2026-12-20",
+   "path": "states/la/index.json"
+  },
+  {
+   "code": "MA",
+   "bbox": [
+    41.461,
+    -73.461,
+    43.051,
+    -70.157
+   ],
+   "towns": 58,
+   "count": 6769,
+   "updated": "2026-12-20",
+   "path": "states/ma/index.json"
+  },
+  {
+   "code": "MD",
+   "bbox": [
+    37.775,
+    -79.604,
+    39.905,
+    -74.871
+   ],
+   "towns": 140,
+   "count": 5071,
+   "updated": "2026-12-20",
+   "path": "states/md/index.json"
+  },
+  {
+   "code": "ME",
+   "bbox": [
+    43.224,
+    -70.958,
+    47.037,
+    -66.809
+   ],
+   "towns": 23,
+   "count": 2071,
+   "updated": "2026-12-20",
+   "path": "states/me/index.json"
+  },
+  {
+   "code": "MI",
+   "bbox": [
+    41.523,
+    -90.35,
+    47.498,
+    -82.234
+   ],
+   "towns": 513,
+   "count": 15444,
+   "updated": "2026-12-20",
+   "path": "states/mi/index.json"
+  },
+  {
+   "code": "MN",
+   "bbox": [
+    43.305,
+    -97.426,
+    49.169,
+    -90.144
+   ],
+   "towns": 829,
+   "count": 34276,
+   "updated": "2026-12-20",
+   "path": "states/mn/index.json"
+  },
+  {
+   "code": "MO",
+   "bbox": [
+    35.84,
+    -95.733,
+    40.751,
+    -88.97
+   ],
+   "towns": 864,
+   "count": 27453,
+   "updated": "2026-12-20",
+   "path": "states/mo/index.json"
+  },
+  {
+   "code": "MS",
+   "bbox": [
+    30.095,
+    -91.586,
+    35.156,
+    -87.986
+   ],
+   "towns": 290,
+   "count": 14503,
+   "updated": "2026-12-20",
+   "path": "states/ms/index.json"
+  },
+  {
+   "code": "MT",
+   "bbox": [
+    44.438,
+    -116.091,
+    49.1,
+    -103.851
+   ],
+   "towns": 125,
+   "count": 3353,
+   "updated": "2026-12-20",
+   "path": "states/mt/index.json"
+  },
+  {
+   "code": "NC",
+   "bbox": [
+    33.666,
+    -84.225,
+    36.738,
+    -75.426
+   ],
+   "towns": 535,
+   "count": 30876,
+   "updated": "2026-12-20",
+   "path": "states/nc/index.json"
+  },
+  {
+   "code": "ND",
+   "bbox": [
+    45.743,
+    -104.205,
+    49.194,
+    -96.412
+   ],
+   "towns": 301,
+   "count": 4439,
+   "updated": "2026-12-20",
+   "path": "states/nd/index.json"
+  },
+  {
+   "code": "NE",
+   "bbox": [
+    39.809,
+    -104.249,
+    43.146,
+    -95.231
+   ],
+   "towns": 454,
+   "count": 7922,
+   "updated": "2026-12-20",
+   "path": "states/ne/index.json"
+  },
+  {
+   "code": "NH",
+   "bbox": [
+    42.549,
+    -72.535,
+    44.684,
+    -70.58
+   ],
+   "towns": 13,
+   "count": 1553,
+   "updated": "2026-12-20",
+   "path": "states/nh/index.json"
+  },
+  {
+   "code": "NJ",
+   "bbox": [
+    38.737,
+    -75.673,
+    41.409,
+    -73.717
+   ],
+   "towns": 319,
+   "count": 8809,
+   "updated": "2026-12-20",
+   "path": "states/nj/index.json"
+  },
+  {
+   "code": "NM",
+   "bbox": [
+    31.624,
+    -109.201,
+    37.09,
+    -102.851
+   ],
+   "towns": 104,
+   "count": 12683,
+   "updated": "2026-12-20",
+   "path": "states/nm/index.json"
+  },
+  {
+   "code": "NV",
+   "bbox": [
+    35.644,
+    -120.05,
+    41.313,
+    -113.879
+   ],
+   "towns": 19,
+   "count": 11511,
+   "updated": "2026-12-20",
+   "path": "states/nv/index.json"
+  },
+  {
+   "code": "NY",
+   "bbox": [
+    40.386,
+    -79.794,
+    45.191,
+    -71.996
+   ],
+   "towns": 581,
+   "count": 15901,
+   "updated": "2026-12-20",
+   "path": "states/ny/index.json"
+  },
+  {
+   "code": "OH",
+   "bbox": [
+    38.222,
+    -85.011,
+    42.127,
+    -80.324
+   ],
+   "towns": 879,
+   "count": 28237,
+   "updated": "2026-12-20",
+   "path": "states/oh/index.json"
+  },
+  {
+   "code": "OK",
+   "bbox": [
+    33.575,
+    -102.71,
+    37.194,
+    -94.248
+   ],
+   "towns": 567,
+   "count": 44212,
+   "updated": "2026-12-20",
+   "path": "states/ok/index.json"
+  },
+  {
+   "code": "OR",
+   "bbox": [
+    41.813,
+    -124.698,
+    46.387,
+    -116.777
+   ],
+   "towns": 236,
+   "count": 13288,
+   "updated": "2026-12-20",
+   "path": "states/or/index.json"
+  },
+  {
+   "code": "PA",
+   "bbox": [
+    39.527,
+    -80.708,
+    42.413,
+    -74.5
+   ],
+   "towns": 969,
+   "count": 15076,
+   "updated": "2026-12-20",
+   "path": "states/pa/index.json"
+  },
+  {
+   "code": "RI",
+   "bbox": [
+    41.277,
+    -71.7,
+    42.202,
+    -71.12
+   ],
+   "towns": 8,
+   "count": 664,
+   "updated": "2026-12-20",
+   "path": "states/ri/index.json"
+  },
+  {
+   "code": "SC",
+   "bbox": [
+    31.99,
+    -83.291,
+    35.375,
+    -78.503
+   ],
+   "towns": 266,
+   "count": 13789,
+   "updated": "2026-12-20",
+   "path": "states/sc/index.json"
+  },
+  {
+   "code": "SD",
+   "bbox": [
+    42.336,
+    -104.175,
+    46.138,
+    -96.256
+   ],
+   "towns": 291,
+   "count": 5469,
+   "updated": "2026-12-20",
+   "path": "states/sd/index.json"
+  },
+  {
+   "code": "TN",
+   "bbox": [
+    34.794,
+    -90.169,
+    36.834,
+    -81.605
+   ],
+   "towns": 337,
+   "count": 25231,
+   "updated": "2026-12-20",
+   "path": "states/tn/index.json"
+  },
+  {
+   "code": "TX",
+   "bbox": [
+    25.796,
+    -106.799,
+    36.694,
+    -93.554
+   ],
+   "towns": 1214,
+   "count": 106953,
+   "updated": "2026-12-21",
+   "path": "states/tx/index.json"
+  },
+  {
+   "code": "UT",
+   "bbox": [
+    36.815,
+    -114.225,
+    42.176,
+    -109.136
+   ],
+   "towns": 255,
+   "count": 52807,
+   "updated": "2026-12-21",
+   "path": "states/ut/index.json"
+  },
+  {
+   "code": "VA",
+   "bbox": [
+    36.378,
+    -83.315,
+    39.47,
+    -75.153
+   ],
+   "towns": 212,
+   "count": 12895,
+   "updated": "2026-12-21",
+   "path": "states/va/index.json"
+  },
+  {
+   "code": "VT",
+   "bbox": [
+    42.594,
+    -73.503,
+    45.199,
+    -71.779
+   ],
+   "towns": 38,
+   "count": 531,
+   "updated": "2026-12-21",
+   "path": "states/vt/index.json"
+  },
+  {
+   "code": "WA",
+   "bbox": [
+    45.383,
+    -124.59,
+    49.196,
+    -116.84
+   ],
+   "towns": 278,
+   "count": 21269,
+   "updated": "2026-12-21",
+   "path": "states/wa/index.json"
+  },
+  {
+   "code": "WI",
+   "bbox": [
+    42.299,
+    -92.989,
+    47.016,
+    -86.929
+   ],
+   "towns": 597,
+   "count": 20741,
+   "updated": "2026-12-21",
+   "path": "states/wi/index.json"
+  },
+  {
+   "code": "WV",
+   "bbox": [
+    37.063,
+    -82.791,
+    40.813,
+    -77.541
+   ],
+   "towns": 229,
+   "count": 5814,
+   "updated": "2026-12-21",
+   "path": "states/wv/index.json"
+  },
+  {
+   "code": "WY",
+   "bbox": [
+    40.835,
+    -111.215,
+    45.171,
+    -103.875
+   ],
+   "towns": 97,
+   "count": 2842,
+   "updated": "2026-12-21",
+   "path": "states/wy/index.json"
+  }
+ ]
+}
